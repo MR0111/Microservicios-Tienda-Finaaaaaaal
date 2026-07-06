@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/Microservicios-Tienda-Final/carrito/pom.xml" />
+        <option value="$PROJECT_DIR$/Microservicios-Tienda-Final/envios/pom.xml" />
+        <option value="$PROJECT_DIR$/Microservicios-Tienda-Final/eureka-server/pom.xml" />
+        <option value="$PROJECT_DIR$/Microservicios-Tienda-Final/gateway/pom.xml" />
+        <option value="$PROJECT_DIR$/Microservicios-Tienda-Final/inventario/pom.xml" />
+        <option value="$PROJECT_DIR$/Microservicios-Tienda-Final/pagos/pom.xml" />
+        <option value="$PROJECT_DIR$/Microservicios-Tienda-Final/pedidos/pom.xml" />
+        <option value="$PROJECT_DIR$/Microservicios-Tienda-Final/productos/pom.xml" />
+        <option value="$PROJECT_DIR$/Microservicios-Tienda-Final/promociones/pom.xml" />
+        <option value="$PROJECT_DIR$/Microservicios-Tienda-Final/resenas/pom.xml" />
+        <option value="$PROJECT_DIR$/Microservicios-Tienda-Final/soporte/pom.xml" />
+        <option value="$PROJECT_DIR$/Microservicios-Tienda-Final/usuarios/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="openjdk-26" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>

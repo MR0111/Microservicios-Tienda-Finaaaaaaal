@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="resenas" />
+        <module name="pedidos" />
+        <module name="carrito" />
+        <module name="promociones" />
+        <module name="usuarios" />
+        <module name="eureka-server" />
+        <module name="inventario" />
+        <module name="pagos" />
+        <module name="productos" />
+        <module name="soporte" />
+        <module name="envios" />
+        <module name="gateway" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="carrito" options="-parameters" />
+      <module name="envios" options="-parameters" />
+      <module name="eureka-server" options="-parameters" />
+      <module name="gateway" options="-parameters" />
+      <module name="inventario" options="-parameters" />
+      <module name="pagos" options="-parameters" />
+      <module name="pedidos" options="-parameters" />
+      <module name="productos" options="-parameters" />
+      <module name="promociones" options="-parameters" />
+      <module name="resenas" options="-parameters" />
+      <module name="soporte" options="-parameters" />
+      <module name="usuarios" options="-parameters" />
+    </option>
+  </component>
+</project>
